@@ -1,0 +1,41 @@
+.project-div {
+
+    align-items: center;
+    margin: 20px;
+}
+
+.projects-list {
+    display: grid;
+    grid-template-columns: auto auto auto;
+}
+
+.project-item {
+    width: 300px;
+    padding: 20px;
+    margin: 40px auto;
+    border: 1px solid black;
+    border-radius: 5px;
+    text-align: center;
+    background-color: #f0f0f0;
+}
+
+.project-link {
+    text-decoration: none;
+    color: black;
+}
+
+.project-image {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.project-title {
+    margin: 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.project-item:hover {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
